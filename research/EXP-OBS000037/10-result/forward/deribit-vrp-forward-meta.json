@@ -9,7 +9,7 @@
   "warmupDays": 7,
   "rvForwardDays": 7,
   "liveDaysRequiredForGate": 90,
-  "currentLiveDaysCount": 159,
+  "currentLiveDaysCount": 160,
   "currentWarmupDaysCount": 7,
   "fixedParams": {
     "dvolSpikeThresholdVolPts": 5,
@@ -2863,6 +2863,24 @@
       "dvolFetchWindow": {
         "start": "2026-12-08",
         "end": "2026-12-16"
+      },
+      "dvolRowsFetched": 10,
+      "priceSource": "deribit-tradingview",
+      "priceRowsFetched": 10
+    },
+    {
+      "runTimestampUTC": "2026-12-18T07:51:13.707Z",
+      "anchorDateKey": "2026-12-17",
+      "gitCommit": "846c0c05c5b223ebf4158f54789fb2bb4bed7c61",
+      "nodeVersion": "v22.24.0",
+      "mode": "append",
+      "newRowsAppended": 1,
+      "backfillCount": 1,
+      "rowCountBefore": 166,
+      "rowCountAfter": 167,
+      "dvolFetchWindow": {
+        "start": "2026-12-09",
+        "end": "2026-12-17"
       },
       "dvolRowsFetched": 10,
       "priceSource": "deribit-tradingview",
