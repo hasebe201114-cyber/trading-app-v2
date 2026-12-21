@@ -2273,10 +2273,10 @@
     "dvol": 66.18,
     "dvol_daily_change_vol_pts": -2.4599999999999937,
     "dvol_spike_marker": 0,
-    "rv_forward_7d": null,
-    "vrp": null,
-    "net_pnl_pct": null,
-    "sleeve_return": null,
+    "rv_forward_7d": 72.42949922038254,
+    "vrp": -6.249499220382532,
+    "net_pnl_pct": -0.18297856106202448,
+    "sleeve_return": -0.18297856106202448,
     "cohort_week_index": 22,
     "is_cohort_anchor": 0,
     "price_source": "deribit-tradingview"
@@ -2363,6 +2363,20 @@
     "sleeve_return": null,
     "cohort_week_index": 23,
     "is_cohort_anchor": 1,
+    "price_source": "deribit-tradingview"
+  },
+  {
+    "date": "2026-12-20",
+    "phase": "live",
+    "dvol": 69.68,
+    "dvol_daily_change_vol_pts": 2.760000000000005,
+    "dvol_spike_marker": 0,
+    "rv_forward_7d": null,
+    "vrp": null,
+    "net_pnl_pct": null,
+    "sleeve_return": null,
+    "cohort_week_index": 23,
+    "is_cohort_anchor": 0,
     "price_source": "deribit-tradingview"
   }
 ]
