@@ -6679,3 +6679,44 @@ EXECUTION LOG:
 [2026-12-22T08:33:41.174Z] 
 >>> ledger保存: 行数 170 -> 171（新規追記=1, backfill件数=1, 会計マイグレーション=161行）
 [2026-12-22T08:33:41.175Z] >>> 保存: /home/runner/work/trading-app-v2/trading-app-v2/research/EXP-OBS000037/10-result/forward/deribit-vrp-forward-meta.json
+======================================================================
+=== deribit-vrp-forward-paper.ts 実行 2026-12-23T08:26:14.826Z ===
+⚠ 日次冪等追記型。1回の実行で90日分が完成するものではない。
+Git commit: e203eb320f25c869f391aec958ed94cea736979c
+Node version: v22.24.0
+anchorDateKey: 2026-12-22
+mode: append
+rowCountBefore: 171
+rowCountAfter: 172
+newRowsAppended: 1
+backfillCount: 1
+
+REPRODUCTION COMMAND:
+  node --experimental-strip-types scripts/deribit-vrp-forward-paper.ts
+
+EXECUTION LOG:
+[2026-12-23T08:26:14.828Z] === EXP-OBS000037 Stage 2 forward calibration: Deribit VRP フォワード較正ハーネス 日次実行 ===
+[2026-12-23T08:26:14.828Z] 実行UTC時刻: 2026-12-23T08:26:14.826Z
+[2026-12-23T08:26:14.828Z] Node version: v22.24.0
+[2026-12-23T08:26:14.833Z] Git commit: e203eb320f25c869f391aec958ed94cea736979c
+[2026-12-23T08:26:14.834Z] anchorDateKey (最終完全経過UTC日): 2026-12-22
+[2026-12-23T08:26:14.834Z] ⚠ 本実行は日次冪等追記の1回分。90日分を一括生成するものではない。
+[2026-12-23T08:26:14.835Z] 既存ledger行数: 171
+[2026-12-23T08:26:14.835Z] 追記モード: 既存最終日=2026-12-21, 追記対象=2026-12-22
+[2026-12-23T08:26:14.835Z] go-live date: 2026-07-11
+[2026-12-23T08:26:14.836Z] Stage 2 会計マイグレーション: 162行を再計算（旧Stage 0プレースホルダ → §2実測コスト・§3 vegaNotionalPct）
+[2026-12-23T08:26:14.836Z] C2 コホート境界フィールド付与: 171行に cohort_week_index/is_cohort_anchor を追記
+[2026-12-23T08:26:14.836Z] データ取得窓: 2026-12-14..2026-12-22（新規追記=1日, backfill候補=7日）
+[2026-12-23T08:26:14.836Z] 
+>>> DVOL取得
+[2026-12-23T08:26:15.133Z]   DVOL page#1: rowsReturned=10 continuation=null
+[2026-12-23T08:26:15.133Z]   DVOL pagination終了（continuationなし）
+[2026-12-23T08:26:15.133Z]   DVOL取得件数: 10
+[2026-12-23T08:26:15.433Z] 
+>>> BTC-PERPETUAL 価格取得（RV自前計算用）
+[2026-12-23T08:26:15.433Z]   GET https://www.deribit.com/api/v2/public/get_tradingview_chart_data?instrument_name=BTC-PERPETUAL&start_timestamp=1797206400000&end_timestamp=1797984000000&resolution=1D
+[2026-12-23T08:26:15.600Z]   価格取得件数: 10 source=deribit-tradingview status=ok
+[2026-12-23T08:26:15.600Z]   2026-12-22 [live] dvol=66.75 rv7=null vrp=null spike=0 cohort_week=23 anchor=0
+[2026-12-23T08:26:15.601Z] 
+>>> ledger保存: 行数 171 -> 172（新規追記=1, backfill件数=1, 会計マイグレーション=162行）
+[2026-12-23T08:26:15.602Z] >>> 保存: /home/runner/work/trading-app-v2/trading-app-v2/research/EXP-OBS000037/10-result/forward/deribit-vrp-forward-meta.json
