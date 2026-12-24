@@ -9,7 +9,7 @@
   "warmupDays": 7,
   "rvForwardDays": 7,
   "liveDaysRequiredForGate": 90,
-  "currentLiveDaysCount": 165,
+  "currentLiveDaysCount": 166,
   "currentWarmupDaysCount": 7,
   "fixedParams": {
     "dvolSpikeThresholdVolPts": 5,
@@ -25,18 +25,18 @@
   "sleeveReturnJoinNote": "⚠ sleeve_return = net_pnl_pct（週次コホートVRP純益の日次観測値・資本比%）。定義注意: 各日のsleeve_returnはフル週次VRP水準（vrp = DVOL_t − rv_forward_7d_t）からの純益であり、§5-1テール相関用の日次スリーブ損益（vegaNotionalPct × ΔVRP_daily = dvol_daily_change_vol_pts × VEGA）とは別定義。§5-1突合はΔVRPを別途計算すること（dvol_daily_change_vol_pts × VEGA_NOTIONAL_PCT × 100）。OBS000032フォワードledgerとの突合はdate（UTC日）キーで可能だが、スリーブ損益の定義を揃えた上で行うこと。F1/F3判定用の累積損益計算は is_cohort_anchor=1 行のみを7日ごとに非重複サンプリングして週次系列を構築する（Σ全行は約7倍の過大計上になるため厳禁）。",
   "runHistory": [
     {
-      "runTimestampUTC": "2026-12-23T08:26:14.826Z",
-      "anchorDateKey": "2026-12-22",
-      "gitCommit": "e203eb320f25c869f391aec958ed94cea736979c",
+      "runTimestampUTC": "2026-12-24T08:24:47.617Z",
+      "anchorDateKey": "2026-12-23",
+      "gitCommit": "9adac600a9f210dbe5b3d48c48c229edf7dc60a8",
       "nodeVersion": "v22.24.0",
       "mode": "append",
       "newRowsAppended": 1,
       "backfillCount": 1,
-      "rowCountBefore": 171,
-      "rowCountAfter": 172,
+      "rowCountBefore": 172,
+      "rowCountAfter": 173,
       "dvolFetchWindow": {
-        "start": "2026-12-14",
-        "end": "2026-12-22"
+        "start": "2026-12-15",
+        "end": "2026-12-23"
       },
       "dvolRowsFetched": 10,
       "priceSource": "deribit-tradingview",
